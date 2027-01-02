@@ -1,0 +1,8 @@
+<!-- SPDX-FileCopyrightText: 2026 VectorFrost contributors -->
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<path fill="#233e53" d="M4 16q0-6 6-6h14l7 6h23q6 0 6 6v26H4Z"/>
+<rect x="10" y="19" width="44" height="20" rx="3" fill="#c6efed"/>
+<rect x="3" y="22" width="58" height="33" rx="6" fill="#226782"/>
+<path d="M37 33a8 8 0 1 1-16 0 8 8 0 1 1 16 0 M35 39l8 8" transform="translate(0 2)" stroke="#f3ffff" fill="none" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
